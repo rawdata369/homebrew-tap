@@ -1,6 +1,6 @@
 cask "disk-deficit" do
-  version "1.4"
-  sha256 "e4e337bd9c9812a66697f2228deb1d06a9a73fe12d5046dbf1b9cce6ed2d7eab"
+  version "1.5"
+  sha256 "96e6499ac84f106557464cf98e3512484b4007bb5d760fe4a49ef7b0926e5e39"
 
   url "https://diskdeficit.com/download/DiskDeficit-#{version}.dmg"
   name "Disk Deficit"
